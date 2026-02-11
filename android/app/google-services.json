@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "455926000447",
+    "project_id": "support-ticket-system-381dd",
+    "storage_bucket": "support-ticket-system-381dd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:455926000447:android:d4199b9ef6e2cfc749818a",
+        "android_client_info": {
+          "package_name": "com.kazungudev.supportticketsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcCq0PPPR4ipF5rYz45_ZTBb3Dp6HYaIE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
